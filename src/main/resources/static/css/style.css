@@ -10,7 +10,7 @@ body {
 }
 
 header {
-  background-color: #2C7BE5;
+  background-color: #0F356A;
   color: white;
   padding: 1rem;
 }
@@ -30,7 +30,7 @@ section {
 }
 
 button {
-  background-color: #2C7BE5;
+  background-color: #0F356A;
   color: white;
   border: none;
   padding: 0.6rem 1rem;
@@ -39,7 +39,7 @@ button {
 }
 
 button:hover {
-  background-color: #1a68d1;
+  background-color: #0F356A;
 }
 
 label {
