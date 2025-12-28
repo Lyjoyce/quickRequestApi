@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickRequest – Demande de service</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header>
+    <h1>QuickRequest</h1>
+    <nav>
+      <a href="#service">Service</a>
+      <a href="#contact">Demande</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="service">
+      <h2>Un service simple et rapide</h2>
+      <p>QuickRequest vous permet d’envoyer une demande de service en quelques secondes.</p>
+      <button id="startRequest">Faire une demande</button>
+    </section>
+
+    <section id="contact">
+      <h2>Formulaire de demande</h2>
+      
+      <!-- Zone d’annonce accessible conforme WCAG -->
+      <p id="feedback" role="alert" aria-live="assertive" tabindex="-1" style="color:red;"></p>
+
+      <form id="requestForm" novalidate>
+        <label for="name">Nom</label>
+        <input type="text" id="name" required aria-describedby="feedback">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required aria-describedby="feedback">
+
+        <label for="type">Type de demande</label>
+        <select id="type" required aria-describedby="feedback">
+          <option value="">-- Choisir --</option>
+          <option value="info">Demande d’information</option>
+          <option value="devis">Demande de devis</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" minlength="10" aria-describedby="feedback"></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 QuickRequest</p>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
